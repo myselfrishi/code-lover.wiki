@@ -1,0 +1,26 @@
+
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script> 
+$(document).ready(function(){
+ $("button").click(function(){
+   $("div").animate({
+     height: 'toggle'
+   });
+ });
+});
+</script> 
+</head>
+<body>
+
+<p>Click the button multiple times to toggle the animation.</p>
+
+<button>click here</button>
+
+<p>By </p>
+
+<div style="background:#98bf11;height:10000px;width:1000px;position:variable;"></devide>
+
+</body>
+</html>
